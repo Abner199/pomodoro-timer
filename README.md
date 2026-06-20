@@ -64,6 +64,16 @@ npm run dev:vite
 
 > 数据持久化:浏览器模式用 `localStorage`,Electron 模式用 `electron-store`(`%APPDATA%/Pomodoro/config.json`)。
 
+### 5. 部署到 GitHub Pages
+
+完整步骤见 **[docs/GITHUB_PAGES_DEPLOY.md](./docs/GITHUB_PAGES_DEPLOY.md)**,包括:
+
+- 创建仓库 + 推送源码
+- `vite build` 生成静态站
+- 推 `gh-pages` 分支 + 启用 Pages
+- 拿到公开 URL:`https://<用户名>.github.io/pomodoro-timer/`
+- 进阶:GitHub Actions 自动部署
+
 ## 📂 目录结构
 
 ```
